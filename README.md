@@ -53,15 +53,39 @@
 
 </div>
 
-## 🏆 3D Contribution Graph
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
+name: GitHub Profile 3D Contribution Graph
 
----
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
 
-<div align="center">
+permissions:
+  contents: write
 
-**THINK • CODE • DEBUG • REPEAT**
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-3d-contrib/
+          git diff --cached --quiet || git commit -m "Update 3D contribution graph"
+          git push
+
 
 
 
