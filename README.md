@@ -63,13 +63,13 @@
 
 **THINK • CODE • DEBUG • REPEAT**
 
-</div>
-
-
+## 🌌 3D GitHub Contribution Graph
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:312E81&height=180&section=header&text=BHUSHAN%20RATHOD&fontSize=45&fontColor=FFFFFF&animation=fadeIn"/>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
+
+</div>
 
 ### 🚀 DEVELOPER • LEARNER • PROBLEM SOLVER
 
