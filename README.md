@@ -63,13 +63,7 @@
 
 **THINK • CODE • DEBUG • REPEAT**
 
-## 🌌 3D GitHub Contribution Graph
 
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
-
-</div>
 
 ### 🚀 DEVELOPER • LEARNER • PROBLEM SOLVER
 
