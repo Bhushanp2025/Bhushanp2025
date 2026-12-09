@@ -53,17 +53,6 @@
 
 </div>
 
-## 🌌 3D Contribution Graph
-
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg"
-       width="100%"
-       alt="3D GitHub Contribution Graph"/>
-</div>
-
-
-
-
 ### 🚀 DEVELOPER • LEARNER • PROBLEM SOLVER
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+my+DSA+Dashboard;Java+%2B+Problem+Solving;Building+My+Developer+Journey"/>
