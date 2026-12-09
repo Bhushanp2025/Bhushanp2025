@@ -19,19 +19,8 @@
 
 - 🎓 B.Tech Computer Technology Student
 - 💻 Java & Data Structures and Algorithms
-- 🧠 Problem Solving Enthusiast
 - 🤖 Exploring AI and Automation
-- 🔐 Interested in Cybersecurity
 - 🚀 Goal: 150+ LeetCode Problems
-
-## 📊 DSA Progress
-
-| Difficulty | Solved | Target |
-|---|---:|---:|
-| 🟢 Easy | 0 | 50 |
-| 🟡 Medium | 0 | 70 |
-| 🔴 Hard | 0 | 30 |
-| **Total** | **0** | **150** |
 
 ## 🧩 DSA Topics
 
