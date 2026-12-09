@@ -1,14 +1,70 @@
-# Hi there, I'm Bhushan 👋
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=B.Tech+Computer+Science+Student;Systems+%26+ML+Enthusiast;Generative+Retrieval+Researcher;Building+High+Performance+Systems"/
+<div align="center">
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:4B0082,100:00D4FF&height=220&section=header&text=BHUSHAN%20RATHOD&fontSize=48&fontColor=00FFFF&animation=twinkling"/>
 
-### 🤝 Open for Collaboration
-                                                
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&color=00FFFF&center=true&vCenter=true&width=600&lines=Java+%7C+DSA+%7C+LeetCode;Building+Problem+Solving+Skills;150+Problems+Challenge"/>
 
-        Let's build something amazing together! Reach out for collaborations, project ideas, or research partnerships.
+### ⚡ THE CODING JOURNEY ⚡
+
+<img src="https://img.shields.io/badge/FOCUS-DATA%20STRUCTURES-00FFFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LANGUAGE-JAVA-9D4EDD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TARGET-150%20PROBLEMS-00FFFF?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 B.Tech Computer Technology Student
+- 💻 Java & Data Structures and Algorithms
+- 🧠 Problem Solving Enthusiast
+- 🤖 Exploring AI and Automation
+- 🔐 Interested in Cybersecurity
+- 🚀 Goal: 150+ LeetCode Problems
+
+## 📊 DSA Progress
+
+| Difficulty | Solved | Target |
+|---|---:|---:|
+| 🟢 Easy | 0 | 50 |
+| 🟡 Medium | 0 | 70 |
+| 🔴 Hard | 0 | 30 |
+| **Total** | **0** | **150** |
+
+## 🧩 DSA Topics
+
+`Arrays` `Strings` `Hashing` `Two Pointers`  
+`Binary Search` `Linked Lists` `Trees` `Graphs`  
+`Stack` `Queue` `Greedy` `Dynamic Programming`
+
+## 💻 Tech Stack
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,git,github,vscode"/>
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&theme=tokyonight&show_icons=true&hide_border=true"/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+## 🏆 3D Contribution Graph
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
+
+---
+
+<div align="center">
+
+**THINK • CODE • DEBUG • REPEAT**
+
+</div>
+
 
 
 
