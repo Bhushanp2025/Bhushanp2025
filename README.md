@@ -42,9 +42,8 @@
 - 🎓 B.Tech Computer Technology
 - 💻 Java Developer
 - 💻 Python Developer
-- 🧠 DSA Enthusiast
 - 🤖 AI & Automation Explorer
-- 🚀 Future Software Engineer
+- 🚀 Future AI Software Engineer
 
 ### 📍 DETAILS
 
@@ -61,11 +60,11 @@
 
 ### 🎯 CURRENT FOCUS
 
-`Java`
+`Java,C,`
 
 `Data Structures`
 
-`Python`
+`Python,Numpay,Pandas,Data Science`
 
 `Problem Solving`
 
@@ -88,7 +87,6 @@
 Hey! I'm **Bhushan Rathod**, a Computer Technology student passionate about software development, problem-solving and emerging technologies.
 
 - 🔹 Learning Java and DSA.
-- 🔹 Practicing coding challenges.
 - 🔹 Exploring Artificial Intelligence.
 - 🔹 Interested in Full-Stack Development.
 - 🔹 Working towards 150+ LeetCode problems.
