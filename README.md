@@ -64,7 +64,7 @@
 
 `Data Structures`
 
-`Algorithms`
+`Python`
 
 `Problem Solving`
 
