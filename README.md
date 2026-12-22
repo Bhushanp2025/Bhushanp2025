@@ -41,6 +41,7 @@
 
 - 🎓 B.Tech Computer Technology
 - 💻 Java Developer
+- 💻 Python Developer
 - 🧠 DSA Enthusiast
 - 🤖 AI & Automation Explorer
 - 🚀 Future Software Engineer
@@ -55,7 +56,7 @@
 
 - 🥇 SIH 2026 – Achievement
 - ⭐ Techfest IIT Bombay Ambassador
-- 💻 LeetCode Practice
+- ⭐ CampuCrew Ambassador
 - 🚀 Building Projects
 
 ### 🎯 CURRENT FOCUS
